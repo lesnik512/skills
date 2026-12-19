@@ -13,7 +13,7 @@ Identify the intended next step and assess the task using its description, confi
 - [ ] The scope is defined.
 - [ ] The business or technical value is understood.
 - [ ] Acceptance criteria are clear and testable.
-- [ ] Dependencies and blockers are identified.
+- [ ] Dependencies are understood, and no unresolved blockers prevent the intended next step.
 - [ ] The task is sufficiently small and estimable.
 - [ ] Required context, contracts, and references are available.
 - [ ] Applicable non-functional requirements are defined.
