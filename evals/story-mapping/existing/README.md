@@ -1,0 +1,2 @@
+# Neighborhood book lending kiosk
+Members browse available titles, borrow with their member ID, view their own active loans, renew an eligible loan, and return a book. A confirmation dialog is planned for each return but isn't implemented in the supplied behavior. Printed help says members may borrow two books, but the code is the only implementation evidence. No customer research is available. The kiosk UI is not provided.
