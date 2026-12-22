@@ -8,6 +8,7 @@ Agent skills by Artur Shiriev, packaged for Claude Code and other agents that re
 | [system-analysis](skills/system-analysis/SKILL.md) | Turns business requirements into implementation specs with system behavior, technical contracts, and acceptance criteria. |
 | [definition-of-ready](skills/definition-of-ready/SKILL.md) | Assesses whether a task is ready for its intended next step. |
 | [definition-of-done](skills/definition-of-done/SKILL.md) | Assesses whether a deliverable meets its acceptance criteria and completion requirements. |
+| [story-mapping](skills/story-mapping/SKILL.md) | Builds navigable user story maps with scenario prototypes, behavior rules, and evidence for existing and proposed products. |
 
 ## Install
 
